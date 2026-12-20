@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Магазин овощи и фрукты в Краснодаре — Воронежская, 47д</title>
+<meta name="claude:search" content="Сайт магазина «Овощи и фрукты» в Краснодаре: каталог овощей, фруктов и напитков с ценами (у каждого овоща и фрукта своя страница с сортами), корзина и оформление заказа: самовывоз с оплатой в магазине или доставка по предоплате, отправка заказа в WhatsApp. Светлый зелёный стиль, удобен на телефоне, есть тёмная тема.">
+<meta name="description" content="Магазин овощи и фрукты в Краснодаре на ул. Воронежская, 47д. Свежие овощи по честным ценам, заказ на сайте, самовывоз и доставка по предоплате. Ежедневно с 9:00 до 21:00.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Магазин овощи и фрукты в Краснодаре">
+<meta property="og:description" content="Свежие овощи и фрукты, заказ на сайте, самовывоз. Краснодар, ул. Воронежская, 47д.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GroceryStore","name":"Овощи и фрукты","description":"Магазин овощей и фруктов в Краснодаре","telephone":"+79011028067","address":{"@type":"PostalAddress","streetAddress":"ул. Воронежская, 47д","addressLocality":"Краснодар","addressCountry":"RU"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"21:00"}}</script>
+<style>
+:root{--bg:#f7faf3;--surface:#fff;--text:#1f2a1c;--muted:#5d6b58;--accent:#2f7d32;--accent-text:#fff;--soft:#e4f1da;--border:#dbe6d2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141b12;--surface:#1d261a;--text:#eef4e9;--muted:#a3b39c;--accent:#6fcf74;--accent-text:#0f1a0e;--soft:#26351f;--border:#2e3d28;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141b12;--surface:#1d261a;--text:#eef4e9;--muted:#a3b39c;--accent:#6fcf74;--accent-text:#0f1a0e;--soft:#26351f;--border:#2e3d28;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-bottom:90px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:700;font-size:1.15rem}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.95rem}
+.hero{padding:36px 0 40px;text-align:center}
+.hero h1{font-size:clamp(2rem,8vw,3.2rem);line-height:1.1;margin:0 0 14px}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:520px;margin:0 auto 24px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:600;border:0;font:inherit;font-weight:600;cursor:pointer}
+section{padding:32px 0}
+h2{font-size:1.6rem;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px 10px;text-align:center}
+.card .e{font-size:2.6rem}
+.card h3{margin:4px 0 2px;font-size:1.05rem}
+.card .p{color:var(--accent);font-weight:700}
+.card small{color:var(--muted)}
+.add{margin-top:10px;width:100%;background:var(--soft);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:9px;font:inherit;font-weight:600;cursor:pointer}
+.qty{margin-top:10px;display:flex;align-items:center;justify-content:space-between;background:var(--accent);color:var(--accent-text);border-radius:999px;padding:3px}
+.qty button{width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.25);color:inherit;font-size:1.3rem;cursor:pointer}
+.qty .w{width:64px;padding:6px 4px;text-align:center;font-weight:700;font-size:1rem;border-radius:10px;border:0;background:rgba(255,255,255,.9);color:#1f2a1c}
+.qty i{font-style:normal;font-weight:700;font-size:.95rem;margin-left:-6px}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.perk{background:var(--soft);border-radius:16px;padding:18px}
+.perk b{display:block;margin-bottom:4px}
+.contact{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
+.contact p{margin:6px 0}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--border);display:none;justify-content:space-between;align-items:center;gap:12px;z-index:5}
+.bar.on{display:flex}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center;z-index:10}
+.modal.on{display:flex}
+.sheet{background:var(--surface);width:100%;max-width:520px;max-height:92%;overflow:auto;border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px))}
+.sheet h2{margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)}
+.total{font-weight:700;font-size:1.15rem;padding:12px 0}
+label{display:block;font-size:.9rem;color:var(--muted);margin:12px 0 4px}
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.close{float:right;background:none;border:0;color:var(--muted);font-size:1.6rem;cursor:pointer}
+.note{color:var(--muted);font-size:.85rem;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">🥕 Овощи и фрукты</div><nav><a href="#catalog">Каталог</a><a href="#contacts">Контакты</a></nav></header>
+
+<section id="view" hidden></section>
+<div id="home">
+<div class="hero">
+<h1>Магазин овощей и фруктов<br>в Краснодаре</h1>
+<p>Свежие овощи с грядки на ваш стол. Выберите овощи и фрукты, оформите заказ на сайте и заберите его в магазине или закажите доставку по предоплате.</p>
+<a class="btn" href="#catalog">Выбрать овощи и фрукты</a>
+</div>
+
+<section id="catalog">
+<h2>Каталог: овощи, фрукты, напитки</h2>
+<div class="grid" id="grid"></div>
+<p class="note">Нажмите «В корзину» и впишите точный вес в поле, например 1,3 кг. Кнопки «+» и «−» меняют вес на 0,5 кг, а у напитков — количество на 1 шт. Самовывоз — оплата в магазине, доставка — по предоплате.</p>
+</section>
+
+<section>
+<h2>Как это работает</h2>
+<div class="perks">
+<div class="perk"><b>1. Выберите</b>Добавьте овощи в корзину и укажите вес.</div>
+<div class="perk"><b>2. Оформите</b>Введите имя, телефон, выберите самовывоз или доставку и удобное время.</div>
+<div class="perk"><b>3. Получите</b>Самовывоз: соберём к вашему приходу, оплата на месте. Доставка: привезём после предоплаты.</div>
+</div>
+</section>
+
+<section id="contacts">
+<h2>Контакты</h2>
+<div class="contact">
+<p>📍 Адрес: г. Краснодар, ул. Воронежская, 47д</p>
+<p>🕗 Ежедневно с 9:00 до 21:00</p>
+<p>📞 <a href="tel:+79011028067" style="color:var(--accent)">+7 (901) 102-80-67</a></p>
+</div>
+</section>
+</div></div>
+<footer>© 2026 Овощи и фрукты — магазин в Краснодаре, ул. Воронежская, 47д</footer>
+
+<div class="bar" id="bar">
+<div><b id="barSum"></b><div class="note" id="barCnt" style="margin:0"></div></div>
+<button class="btn" id="openCart">Оформить заказ</button>
+</div>
+
+<div class="modal" id="modal">
+<div class="sheet">
+<button class="close" id="closeCart" aria-label="Закрыть">×</button>
+<h2>Ваш заказ</h2>
+<div id="lines"></div>
+<div class="total" id="total"></div>
+
+<label for="name">Имя</label>
+<input id="name" placeholder="Как вас зовут" autocomplete="name">
+<label for="phone">Телефон</label>
+<input id="phone" type="tel" placeholder="+7 ___ ___-__-__" autocomplete="tel">
+<label for="mode">Способ получения</label>
+<select id="mode"><option value="pickup">Самовывоз — оплата в магазине</option><option value="delivery">Доставка — по предоплате</option></select>
+<div id="addrBox" style="display:none">
+<label for="addr">Адрес доставки</label>
+<input id="addr" placeholder="Улица, дом, квартира, подъезд" autocomplete="street-address">
+</div>
+<div class="two">
+<div><label for="day" id="whenLbl">Когда заберёте</label>
+<select id="day"><option>Сегодня</option><option>Завтра</option></select></div>
+<div><label for="time">Время</label>
+<input id="time" type="time" min="09:00" max="21:00" value="18:00"></div>
+</div>
+<label for="comment">Комментарий (необязательно)</label>
+<textarea id="comment" rows="2" placeholder="Например, помидоры покрепче"></textarea>
+<p class="note" id="modeNote">Самовывоз: г. Краснодар, ул. Воронежская, 47д. Заказ уйдёт в WhatsApp магазина, мы подтвердим его там. Оплата при получении.</p>
+<p class="note" id="err" style="color:#c0392b"></p>
+<button class="btn" id="send" style="width:100%;margin-top:8px">Отправить заказ</button>
+</div>
+</div>
+
+<script>
+var items=[
+{id:1,e:"🍅",n:"Помидоры",p:220},{id:2,e:"🥒",n:"Огурцы",p:150},{id:3,e:"🥕",n:"Морковь",p:60},{id:4,e:"🥔",n:"Картофель",p:45},
+{id:5,e:"🧅",n:"Лук",p:40},{id:6,e:"🥬",n:"Капуста",p:50},{id:7,e:"🫑",n:"Перец",p:260},{id:8,e:"🍆",n:"Баклажаны",p:180},
+{id:9,e:"🥒",n:"Кабачки",p:90},{id:10,e:"🥦",n:"Брокколи",p:280},{id:11,e:"🧄",n:"Чеснок",p:300},{id:12,e:"🍠",n:"Свёкла",p:50},{id:13,e:"🎃",n:"Тыква",p:60},{id:14,e:"🌽",n:"Кукуруза",p:120},{id:15,e:"🌿",n:"Укроп",p:400},{id:31,e:"🌿",n:"Петрушка",p:400},
+{id:16,e:"🍎",n:"Яблоки",p:110},{id:17,e:"🍐",n:"Груши",p:170},{id:18,e:"🍌",n:"Бананы",p:100},{id:19,e:"🍊",n:"Апельсины",p:230},{id:20,e:"🍊",n:"Мандарины",p:170},{id:21,e:"🍋",n:"Лимоны",p:200},{id:22,e:"🍇",n:"Виноград",p:250},{id:23,e:"🥝",n:"Киви",p:260},
+{id:24,e:"🥤",n:"Кока-Кола, 1 л",p:120,u:"шт"},{id:25,e:"🥤",n:"Фанта, 1 л",p:120,u:"шт"},{id:26,e:"🥤",n:"Спрайт, 1 л",p:120,u:"шт"},{id:27,e:"🥤",n:"Пепси, 1 л",p:120,u:"шт"},{id:28,e:"🍋",n:"Лимонад лимонный, 1 л",p:110,u:"шт"},{id:29,e:"💧",n:"Вода, 1,5 л",p:60,u:"шт"},{id:30,e:"🧃",n:"Сок яблочный, 1 л",p:140,u:"шт"}];
+var V={1:[["Розовые",260,"сладкие, мясистые"],["Сливка",200,"плотные, для соления и соусов"],["Черри",320,"мелкие, очень сладкие"]],
+2:[["Гладкие",150,"для салатов"],["Бугорчатые",140,"для засолки"],["Короткоплодные",180,"хрустящие, без горечи"]],
+3:[["Мытая",60,"сладкая, на каждый день"],["Крупная",50,"для тушения и соков"],["Фиолетовая",120,"необычная, для салатов"]],
+4:[["Белый",45,"универсальный, для жарки"],["Красный",50,"плотный, не разваривается"],["Молодой",90,"тонкая кожица"]],
+5:[["Репчатый",40,"классический"],["Красный",70,"сладкий, для салатов"],["Белый",60,"мягкий вкус"]],
+6:[["Белокочанная",50,"для борща и тушения"],["Краснокочанная",80,"для салатов"],["Пекинская",90,"нежные листья"]],
+7:[["Красный сладкий",280,"мясистый, сочный"],["Жёлтый сладкий",280,"мягкий вкус"],["Острый чили",450,"жгучий"]],
+8:[["Фиолетовые",180,"классические"],["Длинные",200,"тонкие, мало семян"],["Белые",220,"нежная мякоть"]],
+9:[["Зелёные",90,"для жарки и оладий"],["Жёлтые",110,"нежная кожица"],["Цукини",100,"тёмные, плотные"]],
+10:[["Классическая",280,"свежая, плотные соцветия"],["Романеско",380,"ореховый вкус"]],
+11:[["Белый",300,"мягкий"],["Фиолетовый",340,"острый, ароматный"],["Молодой",260,"сезонный, нежный"]],
+12:[["Столовая",50,"для борща и салатов"],["Длинная",55,"сладкая"],["Золотая",90,"жёлтая, не красит"]],
+13:[["Мускатная",80,"сладкая, нежная"],["Хоккайдо",90,"для запекания"],["Крупноплодная",50,"для каш и выпечки"]],
+14:[["Сахарная",120,"сладкая, для варки"],["Молочной спелости",140,"нежные зёрна"]],
+15:[["Грибовский",400,"ароматный, пучок"],["Кустовой",420,"пышный, много зелени"]],
+31:[["Курчавая",420,"для украшения блюд"],["Листовая",400,"сильный аромат"]],
+16:[["Гала",110,"сладкие, хрустящие"],["Голден",120,"мягкие, медовые"],["Гренни Смит",130,"зелёные, кисловатые"]],
+17:[["Конференция",170,"сладкие, сочные"],["Вильямс",190,"ароматные"],["Дюшес",160,"нежные, десертные"]],
+18:[["Обычные",100,"классические"],["Мини",160,"мелкие, сладкие"]],
+19:[["Египетские",230,"сочные, сладкие"],["Марокканские",250,"тонкая кожура"],["Красные",320,"красная мякоть"]],
+20:[["Марокканские",170,"сладкие"],["Абхазские",200,"ароматные, с кислинкой"],["Клементины",190,"без косточек"]],
+21:[["Турецкие",200,"сочные"],["Крупные",230,"толстая кожура"]],
+22:[["Кишмиш белый",250,"без косточек"],["Кишмиш тёмный",270,"сладкий, без косточек"],["Изабелла",220,"ароматный, с косточками"]],
+23:[["Зелёный",260,"сладко-кислый"],["Золотой",380,"очень сладкий"]]};
+var cur=0;
+Object.keys(V).forEach(function(g){g=+g;var P=items.filter(function(i){return i.id===g})[0];V[g].forEach(function(v,k){items.push({id:g*100+k+1,g:g,e:P.e,n:P.n+", "+v[0],s:v[0],p:v[1],d:v[2]})})});
+function byId(id){return items.filter(function(i){return i.id===id})[0]}
+function step(id){return byId(id).u?1:.5}
+var cart={};
+var $=function(i){return document.getElementById(i)};
+function fmt(n){return String(n).replace(".",",")}
+function rub(n){return Math.round(n)+" ₽"}
+function card(it){
+  var q=cart[it.id]||0;
+  if(V[it.id]){var ps=V[it.id].map(function(v){return v[1]});return '<div class="card" data-go="'+it.id+'" style="cursor:pointer"><div class="e">'+it.e+'</div><h3>'+it.n+'</h3><div class="p">от '+Math.min.apply(0,ps)+' ₽</div><small>за кг · сортов: '+ps.length+'</small><button class="add" data-go="'+it.id+'">Выбрать сорт</button></div>'}
+  var ctl=q?'<div class="qty"><button data-m="'+it.id+'">−</button><span style="display:flex;align-items:center;gap:8px"><input class="w" data-w="'+it.id+'" inputmode="decimal" value="'+fmt(q)+'" aria-label="Количество"><i>'+(it.u||'кг')+'</i></span><button data-a="'+it.id+'">+</button></div>'
+           :'<button class="add" data-a="'+it.id+'">В корзину</button>';
+  return '<div class="card"><div class="e">'+it.e+'</div><h3>'+(it.s||it.n)+'</h3>'+(it.d?'<small>'+it.d+'</small>':'')+'<div class="p">'+it.p+' ₽</div><small>'+(it.u?'за шт':'за кг')+'</small>'+ctl+'</div>';
+}
+function draw(){
+ $("grid").innerHTML=items.filter(function(it){return!it.g}).map(card).join("");
+ if(cur){var P=byId(cur);$("view").innerHTML='<p><a href="#catalog" style="color:var(--accent)">← Весь каталог</a></p><div style="font-size:3rem">'+P.e+'</div><h2>'+P.n+': выберите сорт</h2><div class="grid">'+items.filter(function(i){return i.g===cur}).map(card).join("")+'</div><p class="note">Цена за кг. Вес можно вписать вручную, например 1,3 кг.</p>'}
+ var sum=0,cnt=0;
+ var kg=0,pc=0;items.forEach(function(it){var q=cart[it.id]||0;sum+=q*it.p;cnt+=q;if(it.u)pc+=q;else kg+=q});
+ $("bar").className="bar"+(cnt?" on":"");
+ $("barSum").textContent=rub(sum);
+ $("barCnt").textContent=[kg?fmt(Math.round(kg*1000)/1000)+" кг":"",pc?pc+" шт":""].filter(Boolean).join(" · ")+" в корзине";
+ $("lines").innerHTML=items.filter(function(it){return cart[it.id]}).map(function(it){
+  return '<div class="row"><span>'+it.e+' '+it.n+' · '+fmt(cart[it.id])+' '+(it.u||'кг')+'</span><b>'+rub(cart[it.id]*it.p)+'</b></div>';
+ }).join("");
+ $("total").textContent="Итого: "+rub(sum);
+ return sum;
+}
+function change(id,d){
+ var q=Math.max(0,Math.round(((cart[id]||0)+d)*1000)/1000);
+ if(q)cart[id]=q;else delete cart[id];
+ draw();
+ if(!Object.keys(cart).length)$("modal").className="modal";
+}
+document.addEventListener("click",function(e){
+ var t=e.target;var g=t.closest&&t.closest("[data-go]");if(g){location.hash="p"+g.dataset.go;return}
+ if(t.dataset.a)change(+t.dataset.a,step(+t.dataset.a));
+ else if(t.dataset.m)change(+t.dataset.m,-step(+t.dataset.m));
+});
+document.addEventListener("focusin",function(e){if(e.target.dataset.w)e.target.select()});
+document.addEventListener("change",function(e){
+ var t=e.target;
+ if(!t.dataset.w)return;
+ var v=parseFloat(String(t.value).replace(",","."));
+ v=isNaN(v)?0:(byId(+t.dataset.w).u?Math.min(100,Math.round(v)):Math.min(100,Math.round(v*1000)/1000));
+ if(v>0)cart[+t.dataset.w]=v;else delete cart[+t.dataset.w];
+ draw();
+ if(!Object.keys(cart).length)$("modal").className="modal";
+});
+function setMode(){
+ var d=$("mode").value==="delivery";
+ $("addrBox").style.display=d?"block":"none";
+ $("whenLbl").textContent=d?"Когда привезти":"Когда заберёте";
+ $("modeNote").textContent=d?"Доставка оплачивается заранее. Заказ уйдёт в WhatsApp магазина: мы подтвердим его, назовём стоимость доставки и пришлём реквизиты для предоплаты. Привезём после оплаты.":"Самовывоз: г. Краснодар, ул. Воронежская, 47д. Заказ уйдёт в WhatsApp магазина, мы подтвердим его там. Оплата при получении.";
+ $("send").textContent="Отправить заказ";
+}
+$("mode").onchange=setMode;
+$("openCart").onclick=function(){$("err").textContent="";$("modal").className="modal on"};
+$("closeCart").onclick=function(){$("modal").className="modal"};
+$("modal").addEventListener("click",function(e){if(e.target===$("modal"))$("modal").className="modal"});
+$("send").onclick=function(){
+ var name=$("name").value.trim(),phone=$("phone").value.trim(),time=$("time").value;
+ if(!name||phone.replace(/\D/g,"").length<10){$("err").textContent="Укажите имя и телефон.";return}
+ if(time<"09:00"||time>"21:00"){$("err").textContent="Магазин работает с 9:00 до 21:00.";return}
+ var dl=$("mode").value==="delivery",addr=$("addr").value.trim();
+ if(dl&&addr.length<5){$("err").textContent="Укажите адрес доставки.";return}
+ var sum=0,txt=(dl?"Новый заказ (доставка, предоплата)":"Новый заказ (самовывоз)")+"\n\n";
+ items.forEach(function(it){var q=cart[it.id];if(q){sum+=q*it.p;txt+=it.n+" — "+fmt(q)+" "+(it.u||"кг")+" — "+rub(q*it.p)+"\n"}});
+ txt+="\nИтого за товар: "+rub(sum)+"\nИмя: "+name+"\nТелефон: "+phone;
+ if(dl)txt+="\nАдрес доставки: "+addr+"\nПривезти: "+$("day").value.toLowerCase()+" в "+time+"\nОплата: предоплата, жду стоимость доставки и реквизиты";
+ else txt+="\nЗаберу: "+$("day").value.toLowerCase()+" в "+time+"\nОплата: при получении";
+ var c=$("comment").value.trim();if(c)txt+="\nКомментарий: "+c;
+ window.open("https://wa.me/79011028067?text="+encodeURIComponent(txt),"_blank");
+};
+function route(){var m=/^#p(\d+)$/.exec(location.hash),it=m&&byId(+m[1]);cur=it&&V[it.id]?it.id:0;$("view").hidden=!cur;$("home").hidden=!!cur;draw();if(cur)scrollTo(0,0);else if(location.hash.length>1){var el=$(location.hash.slice(1));if(el)el.scrollIntoView()}}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
